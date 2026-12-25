@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.awesome-os.cap-npm-debloat",
+  "name": "Awesome-OS npm Debloat Overlay Registry Capability",
+  "version": "0.0.0-taf89e21a.6676b9a9.18c1ffb6.0",
+  "license": "Apache-2.0",
+  "author": "awesome-os",
+  "description": "HTTP .npmrc overlay registry serving 30 verified zero-dependency ESM replacements for legacy npm micro-packages, with package.json auditor, tarball path stripper, LSP import linter, and migration rule emitter. Not a pnpm fork.",
+  "kinds": [
+    "toolchain",
+    "registry",
+    "linter"
+  ],
+  "isolation": "section",
+  "zone": "toolchain",
+  "plane": "core",
+  "specialize": false,
+  "defaultProfile": "x86_64-v3-b8g_v1@dispatch",
+  "provides": [
+    "debloat.catalog",
+    "debloat.audit",
+    "debloat.lint",
+    "debloat.emitRules",
+    "debloat.shouldStripTarballPath",
+    "debloat.verifyCatalog",
+    "debloat.synthesizeTarball",
+    "debloat.startOverlayServer"
+  ],
+  "entryPoints": {
+    "main": "src/index.mts",
+    "capability": "src/capability.mts",
+    "cli": "src/cli.host.mts"
+  },
+  "triplet": {
+    "abi": "af89e21a",
+    "signature": "6676b9a9",
+    "impl": "18c1ffb6"
+  }
+}

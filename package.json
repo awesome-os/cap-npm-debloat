@@ -1,0 +1,26 @@
+{
+  "name": "@awesome-os/cap-npm-debloat",
+  "version": "0.0.0-taf89e21a.6676b9a9.18c1ffb6.0",
+  "type": "module",
+  "description": "HTTP .npmrc overlay registry serving 30 verified zero-dep ESM replacements for legacy npm micro-packages, with package.json auditor, tarball path stripper, LSP import linter, and migration rule emitter.",
+  "exports": {
+    ".": "./src/index.mts",
+    "./capability": "./src/capability.mts",
+    "./catalog": "./src/catalog.mts",
+    "./overlay-server": "./src/overlay-server.host.mts",
+    "./lsp-lint": "./src/lsp-lint.mts",
+    "./cli": "./src/cli.host.mts"
+  },
+  "bin": {
+    "b8g-npm-debloat": "./src/cli.host.mts"
+  },
+  "scripts": {
+    "test": "node --test tests/b8g-npm-debloat.test.mts",
+    "verify-catalog": "node src/cli.host.mts verify-catalog",
+    "serve": "node src/cli.host.mts serve --port 4873"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "Apache-2.0"
+}
